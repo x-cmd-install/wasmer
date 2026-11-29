@@ -1,60 +1,14 @@
-- repo: conancenter
+- repo: arch
+  subrepo: extra
   srcname: wasmer
-  visiblename: wasmer
-  version: 2.3.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 2.2.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 2.1.1
-  origversion: null
-  status: legacy
-- repo: homebrew
-  srcname: wasmer
-  visiblename: wasmer
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Universal WebAssembly Runtime
-- repo: freebsd
-  srcname: devel/wasmer
   binname: wasmer
-  visiblename: devel/wasmer
-  version: 7.5.0
-  origversion: null
-  status: newest
-  summary: WebAssembly Runtime supporting WASIX, WASI and Emscripten
-  maintainers:
-    - kjozic@gmail.com
-  categories:
-    - devel
-- repo: nix_stable_24_11
-  srcname: wasmer
   visiblename: wasmer
-  version: 5.0.4
-  origversion: null
-  status: outdated
-  summary: Universal WebAssembly Runtime
-  maintainers:
-    - brightone@protonmail.com
-    - sgn.hamilton@protonmail.com
-    - nickcao@nichi.co
+  version: 7.5.0
+  origversion: 7.5.0-1
+  status: newest
+  summary: Universal Binaries Powered by WebAssembly
   licenses:
     - MIT
-- repo: homebrew
-  srcname: wasmer
-  visiblename: wasmer
-  version: 7.5.0
-  origversion: null
-  status: newest
-  summary: Universal WebAssembly Runtime
 - repo: aur
   srcname: wasmer-git
   binname: wasmer-git
@@ -67,6 +21,30 @@
     - chocobo1@aur
   licenses:
     - MIT
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 5.0.0
+  origversion: null
+  status: outdated
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.4.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.2.7
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.2.5
+  origversion: null
+  status: legacy
 - repo: conancenter
   srcname: wasmer
   visiblename: wasmer
@@ -103,53 +81,50 @@
   version: 3.0.2
   origversion: null
   status: legacy
-- repo: arch
-  subrepo: extra
+- repo: conancenter
   srcname: wasmer
+  visiblename: wasmer
+  version: 2.3.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 2.2.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 2.1.1
+  origversion: null
+  status: legacy
+- repo: freebsd
+  srcname: devel/wasmer
   binname: wasmer
+  visiblename: devel/wasmer
+  version: 7.5.0
+  origversion: null
+  status: newest
+  summary: WebAssembly Runtime supporting WASIX, WASI and Emscripten
+  maintainers:
+    - kjozic@gmail.com
+  categories:
+    - devel
+- repo: homebrew
+  srcname: wasmer
   visiblename: wasmer
   version: 7.5.0
-  origversion: 7.5.0-1
+  origversion: null
   status: newest
-  summary: Universal Binaries Powered by WebAssembly
-  licenses:
-    - MIT
-- repo: conancenter
+  summary: Universal WebAssembly Runtime
+- repo: homebrew
   srcname: wasmer
   visiblename: wasmer
-  version: 5.0.0
+  version: HEAD
   origversion: null
-  status: outdated
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.4.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.3.3
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.3.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.2.7
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.2.5
-  origversion: null
-  status: legacy
+  status: rolling
+  summary: Universal WebAssembly Runtime
 - repo: macports
   srcname: lang/wasmer
   binname: wasmer
@@ -204,6 +179,19 @@
   origversion: null
   status: outdated
   summary: The Universal WebAssembly Runtime
+  maintainers:
+    - brightone@protonmail.com
+    - sgn.hamilton@protonmail.com
+    - nickcao@nichi.co
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: wasmer
+  visiblename: wasmer
+  version: 5.0.4
+  origversion: null
+  status: outdated
+  summary: Universal WebAssembly Runtime
   maintainers:
     - brightone@protonmail.com
     - sgn.hamilton@protonmail.com
@@ -310,3 +298,15 @@
   summary: WebAssembly runtime
   licenses:
     - MIT License
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.3.3
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.3.0
+  origversion: null
+  status: legacy
