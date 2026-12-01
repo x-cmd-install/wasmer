@@ -14,15 +14,15 @@ x install wasmer
 
 ## Code insight
 
-Total: **311,485** lines of code across **1639** files in the top 5 languages.
+Total: **310,913** lines of code across **1614** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 269,410 | 11,440 | 31,832 | 1208 |
+| Rust | 268,937 | 11,404 | 31,762 | 1208 |
 | C | 16,454 | 1,112 | 3,491 | 298 |
 | Graphql | 7,675 | 0 | 707 | 1 |
 | Cpp | 5,174 | 356 | 1,194 | 64 |
-| WebAssembly | 2,770 | 148 | 294 | 68 |
+| Toml | 2,700 | 310 | 343 | 43 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v7.5.0` (2026-10-01)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-11-19
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 21,264 · **Forks**: 1,043 · **Open issues**: 2,441 · **Contributors**: 247
+- **Stars**: 21,269 · **Forks**: 1,044 · **Open issues**: 2,441 · **Contributors**: 247
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 3598 · **Open PRs**: 6 · **Closed issues**: 2254 · **Open issues**: 187 · **Commits**: 21163
+- **Releases**: 144 · **Merged PRs**: 3601 · **Open PRs**: 5 · **Closed issues**: 2254 · **Open issues**: 187 · **Commits**: 21154
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 47 | 2 | 2 | 24 | 88 |
-| last60d | 2026-10-01 | 2 | 80 | 3 | 9 | 29 | 192 |
-| 90d | 2026-09-01 | 4 | 125 | 3 | 14 | 37 | 320 |
-| last180d | 2026-06-03 | 10 | 286 | 6 | 52 | 55 | 576 |
-| 360d | 2025-12-05 | 24 | 699 | 6 | 177 | 131 | 1253 |
-| last720d | 2024-12-10 | 36 | 1034 | 6 | 388 | 167 | 2448 |
+| 30d | 2026-11-01 | 0 | 50 | 1 | 2 | 24 | 79 |
+| last60d | 2026-10-02 | 0 | 80 | 2 | 9 | 29 | 183 |
+| 90d | 2026-09-02 | 4 | 128 | 2 | 14 | 37 | 311 |
+| last180d | 2026-06-04 | 10 | 286 | 5 | 52 | 55 | 567 |
+| 360d | 2025-12-06 | 24 | 702 | 5 | 177 | 131 | 1244 |
+| last720d | 2024-12-11 | 36 | 1036 | 5 | 386 | 166 | 2422 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for wasmer lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:40:34Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:18:20Z._
