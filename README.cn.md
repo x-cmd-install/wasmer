@@ -26,13 +26,13 @@ x install wasmer
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.2 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install wasmer
 
 ## 流行度
 
-- **Star**: 21,269 · **Fork**: 1,044 · **开放 issue**: 2,441 · **贡献者**: 247
+- **Star**: 21,274 · **Fork**: 1,044 · **开放 issue**: 2,441 · **贡献者**: 247
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install wasmer
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 50 | 1 | 2 | 24 | 79 |
-| last60d | 2026-10-02 | 0 | 80 | 2 | 9 | 29 | 183 |
-| 90d | 2026-09-02 | 4 | 128 | 2 | 14 | 37 | 311 |
-| last180d | 2026-06-04 | 10 | 286 | 5 | 52 | 55 | 567 |
-| 360d | 2025-12-06 | 24 | 702 | 5 | 177 | 131 | 1244 |
-| last720d | 2024-12-11 | 36 | 1036 | 5 | 386 | 166 | 2422 |
+| 30d | 2026-11-03 | 0 | 39 | 1 | 2 | 24 | 79 |
+| last60d | 2026-10-04 | 0 | 79 | 2 | 8 | 29 | 183 |
+| 90d | 2026-09-04 | 4 | 127 | 2 | 14 | 35 | 311 |
+| last180d | 2026-06-06 | 10 | 281 | 5 | 51 | 55 | 567 |
+| 360d | 2025-12-08 | 24 | 701 | 5 | 176 | 131 | 1244 |
+| last720d | 2024-12-13 | 36 | 1035 | 5 | 384 | 165 | 2416 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ wasmer 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T19:18:21Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:15:26Z._

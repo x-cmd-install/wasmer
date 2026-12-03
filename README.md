@@ -26,13 +26,13 @@ Total: **310,913** lines of code across **1614** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.2 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,269 · **Forks**: 1,044 · **Open issues**: 2,441 · **Contributors**: 247
+- **Stars**: 21,274 · **Forks**: 1,044 · **Open issues**: 2,441 · **Contributors**: 247
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 50 | 1 | 2 | 24 | 79 |
-| last60d | 2026-10-02 | 0 | 80 | 2 | 9 | 29 | 183 |
-| 90d | 2026-09-02 | 4 | 128 | 2 | 14 | 37 | 311 |
-| last180d | 2026-06-04 | 10 | 286 | 5 | 52 | 55 | 567 |
-| 360d | 2025-12-06 | 24 | 702 | 5 | 177 | 131 | 1244 |
-| last720d | 2024-12-11 | 36 | 1036 | 5 | 386 | 166 | 2422 |
+| 30d | 2026-11-03 | 0 | 39 | 1 | 2 | 24 | 79 |
+| last60d | 2026-10-04 | 0 | 79 | 2 | 8 | 29 | 183 |
+| 90d | 2026-09-04 | 4 | 127 | 2 | 14 | 35 | 311 |
+| last180d | 2026-06-06 | 10 | 281 | 5 | 51 | 55 | 567 |
+| 360d | 2025-12-08 | 24 | 701 | 5 | 176 | 131 | 1244 |
+| last720d | 2024-12-13 | 36 | 1035 | 5 | 384 | 165 | 2416 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for wasmer lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:18:20Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:15:25Z._
