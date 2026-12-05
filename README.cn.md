@@ -42,41 +42,41 @@ x install wasmer
 
 ## 发布
 
-- **最新版本**: `v7.5.0` (2026-10-01)
+- **最新版本**: `v7.6.0` (2026-12-04)
 - **最近提交**: 2026-11-19
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 21,277 · **Fork**: 1,045 · **开放 issue**: 2,443 · **贡献者**: 247
+- **Star**: 21,275 · **Fork**: 1,045 · **开放 issue**: 2,442 · **贡献者**: 247
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 3601 · **开放 PR**: 6 · **已关闭 issue**: 2254 · **开放 issue**: 189 · **提交数**: 21154
+- **发布数**: 145 · **已合并 PR**: 3602 · **开放 PR**: 3 · **已关闭 issue**: 2255 · **开放 issue**: 187 · **提交数**: 21154
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 38 | 2 | 2 | 26 | 79 |
-| last60d | 2026-10-05 | 0 | 76 | 3 | 6 | 31 | 183 |
-| 90d | 2026-09-05 | 4 | 124 | 3 | 14 | 37 | 311 |
-| last180d | 2026-06-07 | 10 | 281 | 6 | 51 | 57 | 567 |
-| 360d | 2025-12-09 | 24 | 699 | 6 | 174 | 133 | 1244 |
-| last720d | 2024-12-14 | 36 | 1034 | 6 | 384 | 167 | 2415 |
+| 30d | 2026-11-05 | 1 | 39 | 1 | 2 | 26 | 79 |
+| last60d | 2026-10-06 | 1 | 77 | 1 | 6 | 31 | 183 |
+| 90d | 2026-09-06 | 5 | 125 | 1 | 14 | 36 | 311 |
+| last180d | 2026-06-08 | 11 | 274 | 3 | 51 | 56 | 567 |
+| 360d | 2025-12-10 | 25 | 697 | 3 | 173 | 132 | 1244 |
+| last720d | 2024-12-15 | 37 | 1035 | 3 | 384 | 166 | 2414 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [wasmer-darwin-arm64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-darwin-arm64.tar.gz) | 272.3 MiB | `native/darwin/arm64` |
-| [wasmer-full-source.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-full-source.tar.gz) | 116.3 MiB | `native/unknown` |
-| [wasmer-linux-aarch64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-linux-aarch64.tar.gz) | 272.3 MiB | `native/linux/arm64` |
-| [wasmer-linux-amd64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-linux-amd64.tar.gz) | 288.7 MiB | `native/linux/x64` |
-| [wasmer-linux-riscv64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-linux-riscv64.tar.gz) | 90.9 MiB | `native/linux/riscv64` |
-| [wasmer-windows-amd64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-windows-amd64.tar.gz) | 163.1 MiB | `native/win/x64` |
-| [wasmer-windows-gnu64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-windows-gnu64.tar.gz) | 134.4 MiB | `native/win/x64` |
-| [wasmer-windows.exe](https://github.com/wasmerio/wasmer/releases/download/v7.5.0/wasmer-windows.exe) | 108.1 MiB | `native/win/x64` |
+| [wasmer-darwin-arm64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-darwin-arm64.tar.gz) | 300.7 MiB | `native/darwin/arm64` |
+| [wasmer-full-source.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-full-source.tar.gz) | 114.7 MiB | `native/unknown` |
+| [wasmer-linux-aarch64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-aarch64.tar.gz) | 307.1 MiB | `native/linux/arm64` |
+| [wasmer-linux-amd64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-amd64.tar.gz) | 315.8 MiB | `native/linux/x64` |
+| [wasmer-linux-riscv64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-riscv64.tar.gz) | 94.0 MiB | `native/linux/riscv64` |
+| [wasmer-windows-amd64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows-amd64.tar.gz) | 187.5 MiB | `native/win/x64` |
+| [wasmer-windows-gnu64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows-gnu64.tar.gz) | 160.5 MiB | `native/win/x64` |
+| [wasmer-windows.exe](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows.exe) | 125.2 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ wasmer 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:00:46Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:40:54Z._
