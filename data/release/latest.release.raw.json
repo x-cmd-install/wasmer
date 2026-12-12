@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 315358492,
       "digest": "sha256:d3f071b3c09cf0ba847d0a734ee8da50fe37d4c97d2cea36a7230cf93cbe227a",
-      "download_count": 277,
+      "download_count": 482,
       "created_at": "2026-12-04T10:59:53Z",
       "updated_at": "2026-12-04T11:00:05Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 322020425,
       "digest": "sha256:e9371a45b30661c78810119b2a130f76762b52562f5a50881d1096e6eb3f0f10",
-      "download_count": 525,
+      "download_count": 952,
       "created_at": "2026-12-04T10:59:34Z",
       "updated_at": "2026-12-04T10:59:43Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-aarch64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 331151542,
       "digest": "sha256:82f7efcd2af16a79498d2edde4ea1b6588440c88e7ec82560feea92f6fd5c417",
-      "download_count": 8336,
+      "download_count": 17896,
       "created_at": "2026-12-04T10:59:20Z",
       "updated_at": "2026-12-04T10:59:33Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-linux-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 196624565,
       "digest": "sha256:0b30ee80ea6e629d4fc9160dd5fbbb40ecd1ecb964edba5d9ca07c43f591a8f5",
-      "download_count": 434,
+      "download_count": 698,
       "created_at": "2026-12-04T10:59:11Z",
       "updated_at": "2026-12-04T10:59:19Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 168290545,
       "digest": "sha256:60497bb8ff635af5995186b6412b6e3fec0e8bc51f1bfc72568ea35d3ddadaff",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-04T10:59:48Z",
       "updated_at": "2026-12-04T10:59:52Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows-gnu64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 131295485,
       "digest": "sha256:f0f71dd4da7a59b3249dea14ceec3e1081ac4b629350b0d259d9696a31eac5b6",
-      "download_count": 374,
+      "download_count": 454,
       "created_at": "2026-12-04T10:59:02Z",
       "updated_at": "2026-12-04T10:59:06Z",
       "browser_download_url": "https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows.exe"
