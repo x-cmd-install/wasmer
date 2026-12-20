@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,313 · **Forks**: 1,050 · **Open issues**: 2,444 · **Contributors**: 247
+- **Stars**: 21,317 · **Forks**: 1,052 · **Open issues**: 2,444 · **Contributors**: 247
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 3602 · **Open PRs**: 5 · **Closed issues**: 2278 · **Open issues**: 166 · **Commits**: 21171
+- **Releases**: 145 · **Merged PRs**: 3602 · **Open PRs**: 8 · **Closed issues**: 2278 · **Open issues**: 166 · **Commits**: 21171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 14 | 3 | 0 | 10 | 17 |
-| last60d | 2026-10-20 | 1 | 62 | 3 | 3 | 32 | 170 |
-| 90d | 2026-09-20 | 3 | 112 | 3 | 12 | 37 | 283 |
-| last180d | 2026-06-22 | 11 | 242 | 5 | 47 | 58 | 547 |
-| 360d | 2025-12-24 | 25 | 662 | 5 | 171 | 127 | 1174 |
-| last720d | 2024-12-29 | 36 | 1031 | 5 | 393 | 153 | 2410 |
+| 30d | 2026-11-20 | 1 | 13 | 6 | 0 | 10 | 17 |
+| last60d | 2026-10-21 | 1 | 61 | 6 | 3 | 32 | 140 |
+| 90d | 2026-09-21 | 3 | 111 | 6 | 12 | 36 | 267 |
+| last180d | 2026-06-23 | 11 | 241 | 8 | 44 | 58 | 501 |
+| 360d | 2025-12-25 | 25 | 662 | 8 | 171 | 127 | 1174 |
+| last720d | 2024-12-30 | 36 | 1031 | 8 | 393 | 153 | 2410 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for wasmer lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:13:01Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:36Z._
