@@ -3,8 +3,8 @@
   srcname: wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
-  origversion: 7.5.0-1
+  version: 7.6.0
+  origversion: 7.6.0-1
   status: newest
   summary: Universal Binaries Powered by WebAssembly
   licenses:
@@ -31,6 +31,18 @@
   srcname: wasmer
   visiblename: wasmer
   version: 4.4.0
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.3.3
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 4.3.0
   origversion: null
   status: legacy
 - repo: conancenter
@@ -104,8 +116,8 @@
   binname: wasmer
   visiblename: devel/wasmer
   version: 7.5.0
-  origversion: null
-  status: newest
+  origversion: 7.5.0_1
+  status: outdated
   summary: WebAssembly Runtime supporting WASIX, WASI and Emscripten
   maintainers:
     - kjozic@gmail.com
@@ -114,7 +126,7 @@
 - repo: homebrew
   srcname: wasmer
   visiblename: wasmer
-  version: 7.5.0
+  version: 7.6.0
   origversion: null
   status: newest
   summary: Universal WebAssembly Runtime
@@ -129,7 +141,7 @@
   srcname: lang/wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
+  version: 7.6.0
   origversion: null
   status: newest
   summary: The leading WebAssembly Runtime supporting WASI and Emscripten
@@ -144,8 +156,8 @@
   srcname: wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
-  origversion: 7.5.0-1
+  version: 7.6.0
+  origversion: 7.6.0-1
   status: newest
   summary: Universal Binaries Powered by WebAssembly
   licenses:
@@ -155,8 +167,8 @@
   srcname: wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
-  origversion: 7.5.0-1
+  version: 7.6.0
+  origversion: 7.6.0-1
   status: newest
   summary: Universal Binaries Powered by WebAssembly
   licenses:
@@ -166,8 +178,8 @@
   srcname: wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
-  origversion: 7.5.0-1
+  version: 7.6.0
+  origversion: 7.6.0-1
   status: newest
   summary: Universal Binaries Powered by WebAssembly
   licenses:
@@ -235,33 +247,33 @@
     - nickcao@nichi.co
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: wasmer
   visiblename: wasmer
   version: 7.5.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Universal WebAssembly Runtime
   maintainers:
     - nickcao@nichi.co
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: wasmer
-  binname: wasmer
   visiblename: wasmer
   version: 7.5.0
-  origversion: 7.5.0-1
-  status: newest
-  summary: Universal Binaries Powered by WebAssembly
+  origversion: null
+  status: outdated
+  summary: Universal WebAssembly Runtime
+  maintainers:
+    - nickcao@nichi.co
   licenses:
     - MIT
 - repo: scoop
   subrepo: main
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
+  version: 7.6.0
   origversion: null
   status: newest
   licenses:
@@ -271,7 +283,7 @@
   visiblename: wasmer
   version: 7.5.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Run any code on any client
   maintainers:
     - rene@exactco.de
@@ -283,7 +295,7 @@
   srcname: wasmer
   binname: wasmer
   visiblename: wasmer
-  version: 7.5.0
+  version: 7.6.0
   origversion: null
   status: newest
   summary: A fast and secure WebAssembly runtime
@@ -292,21 +304,9 @@
 - repo: wikidata
   srcname: Q105554548
   visiblename: Wasmer
-  version: 7.5.0
+  version: 7.6.0
   origversion: null
   status: newest
   summary: WebAssembly runtime
   licenses:
     - MIT License
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.3.3
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 4.3.0
-  origversion: null
-  status: legacy
