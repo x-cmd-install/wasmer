@@ -1,3 +1,9 @@
+- repo: conancenter
+  srcname: wasmer
+  visiblename: wasmer
+  version: 2.1.1
+  origversion: null
+  status: legacy
 - repo: arch
   subrepo: extra
   srcname: wasmer
@@ -103,12 +109,6 @@
   srcname: wasmer
   visiblename: wasmer
   version: 2.2.0
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: wasmer
-  visiblename: wasmer
-  version: 2.1.1
   origversion: null
   status: legacy
 - repo: freebsd
@@ -301,12 +301,3 @@
   summary: A fast and secure WebAssembly runtime
   maintainers:
     - termux@github
-- repo: wikidata
-  srcname: Q105554548
-  visiblename: Wasmer
-  version: 7.6.0
-  origversion: null
-  status: newest
-  summary: WebAssembly runtime
-  licenses:
-    - MIT License
