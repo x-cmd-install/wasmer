@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,345 · **Forks**: 1,058 · **Open issues**: 2,444 · **Contributors**: 247
+- **Stars**: 21,347 · **Forks**: 1,058 · **Open issues**: 2,446 · **Contributors**: 247
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 3602 · **Open PRs**: 15 · **Closed issues**: 2285 · **Open issues**: 159 · **Commits**: 21171
+- **Releases**: 145 · **Merged PRs**: 3602 · **Open PRs**: 16 · **Closed issues**: 2285 · **Open issues**: 161 · **Commits**: 21171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 13 | 1 | 26 | 1 |
-| last60d | 2026-11-01 | 1 | 51 | 13 | 3 | 49 | 97 |
-| 90d | 2026-10-02 | 1 | 81 | 13 | 10 | 54 | 205 |
-| last180d | 2026-07-04 | 9 | 229 | 15 | 40 | 69 | 491 |
-| 360d | 2026-01-05 | 25 | 656 | 15 | 175 | 133 | 1158 |
-| last720d | 2025-01-10 | 35 | 1023 | 15 | 394 | 147 | 2396 |
+| 30d | 2026-12-02 | 1 | 0 | 14 | 1 | 28 | 1 |
+| last60d | 2026-11-02 | 1 | 45 | 14 | 3 | 51 | 97 |
+| 90d | 2026-10-03 | 1 | 80 | 14 | 10 | 56 | 205 |
+| last180d | 2026-07-05 | 9 | 229 | 16 | 40 | 71 | 491 |
+| 360d | 2026-01-06 | 25 | 655 | 16 | 174 | 135 | 1158 |
+| last720d | 2025-01-11 | 35 | 1023 | 16 | 392 | 149 | 2388 |
 
 ## Release assets
 
@@ -78,16 +78,6 @@ Lowest-scoring checks:
 | [wasmer-windows-gnu64.tar.gz](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows-gnu64.tar.gz) | 160.5 MiB | `native/win/x64` |
 | [wasmer-windows.exe](https://github.com/wasmerio/wasmer/releases/download/v7.6.0/wasmer-windows.exe) | 125.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/wasmer). **8** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `7.6.0` | ✅ latest |
-| Homebrew | `7.6.0` | ✅ latest |
-| Nix unstable | `7.5.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for wasmer lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wasmer` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +87,4 @@ Install metadata for wasmer lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:28Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:38:57Z._
